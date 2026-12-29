@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workbench"
+version = "0.1.0"
+description = "A terminal UI that ties together cipher-toolkit, deobfuscator, log-analyser and password-checker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["textual>=1.0", "requests>=2.31"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+workbench = "workbench.app:main"
+
+[tool.setuptools]
+packages = ["workbench"]
+
+[tool.setuptools.package-data]
+workbench = ["*.tcss"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

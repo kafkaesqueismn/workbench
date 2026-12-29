@@ -1,0 +1,133 @@
+ToolPane {
+    padding: 0 1;
+}
+
+.toolbar {
+    height: auto;
+    margin-bottom: 1;
+}
+.toolbar > * {
+    margin-right: 1;
+}
+.toolbar Select {
+    width: 24;
+}
+.toolbar Input {
+    width: 1fr;
+}
+.toolbar Input.num {
+    width: 12;
+}
+
+.heading {
+    text-style: bold;
+    color: $accent;
+    margin-top: 1;
+}
+.hint {
+    color: $text-muted;
+    padding: 1 1 0 1;
+}
+.status {
+    color: $success;
+    padding: 0 1;
+}
+.status.error {
+    color: $error;
+}
+.status.ok {
+    color: $success;
+}
+
+/* input / output side by side */
+.io {
+    height: 1fr;
+    min-height: 8;
+}
+.io > Vertical {
+    margin-right: 1;
+}
+.io TextArea {
+    height: 1fr;
+}
+
+#analysis {
+    height: auto;
+    max-height: 50%;
+}
+#analysis DataTable {
+    height: auto;
+    max-height: 12;
+}
+#ioc {
+    height: 3;
+    margin: 0 1;
+}
+#ioc > .sparkline--max-color {
+    color: $success;
+}
+#ioc > .sparkline--min-color {
+    color: $panel-lighten-3;
+}
+
+/* logs */
+#stats {
+    height: 5;
+}
+.stat {
+    width: 1fr;
+    height: 5;
+    border: round $accent;
+    border-title-color: $text-muted;
+    content-align: center middle;
+    text-style: bold;
+    margin-right: 1;
+}
+#log-tables DataTable {
+    height: auto;
+    max-height: 14;
+}
+#tops {
+    height: auto;
+}
+#tops > Vertical {
+    height: auto;
+    margin-right: 2;
+}
+
+/* password */
+#pw-result {
+    height: auto;
+    padding: 1 2;
+    border: round $panel-lighten-2;
+}
+#meter {
+    height: 1;
+    margin-bottom: 1;
+}
+#rating {
+    width: 22;
+    text-style: bold;
+}
+#rating.weak { color: $error; }
+#rating.fair { color: $warning; }
+#rating.strong { color: $success; }
+#rating.vstrong { color: $success; text-style: bold reverse; }
+#score {
+    width: 1fr;
+}
+#score Bar {
+    width: 1fr;
+}
+#feedback {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#pipe {
+    dock: bottom;
+    height: 1;
+    padding: 0 1;
+    background: $boost;
+    margin-bottom: 1;
+}
